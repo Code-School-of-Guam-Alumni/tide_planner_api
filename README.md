@@ -1,24 +1,8 @@
-# README
+# Tide Planner API (demo)
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A Rails API with users and tasks. All names in it are made up.
 
-Things you may want to cover:
+## Base URL
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+Every route lives under `/api/v1`, for example `http://localhost:3000/api/v1/tasks`.
+The old unversioned routes (like `/tasks`) were removed on purpose, so a request to them is a 404.

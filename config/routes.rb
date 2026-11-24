@@ -7,6 +7,7 @@ Rails.application.routes.draw do
       post "/tasks" => "tasks#create"
       get "/tasks/:id" => "tasks#show"
       put "/tasks/:id" => "tasks#update"
+      patch "/tasks/:id" => "tasks#update"
       delete "/tasks/:id" => "tasks#destroy"
 
       post "/users" => "users#create"

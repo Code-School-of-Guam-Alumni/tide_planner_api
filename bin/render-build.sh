@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Exit on error
+# Prepare the API before Render starts it.
 set -o errexit
 
 bundle install

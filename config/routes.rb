@@ -12,6 +12,7 @@ Rails.application.routes.draw do
 
       post "/users" => "users#create"
       post "/login" => "sessions#create"
+      get "/me" => "users#me"
     end
   end
 end
